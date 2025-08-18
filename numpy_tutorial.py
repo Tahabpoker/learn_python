@@ -142,7 +142,6 @@ print(np.log10(a))
 print(np.log2(a))
 
 # array functions in numpy 
-
 a = np.array([1,2,3])
 print(np.append(a,[7,8,9])) # [1 2 3 7 8 9]
 print(a) # [1 2 3] # most of the functions donot change the value rather return them 
@@ -227,7 +226,6 @@ ar = [v for v in a.flat]
 print(ar) # [np.int64(1), np.int64(2), np.int64(3), np.int64(4), np.int64(5), np.int64(6), np.int64(7), np.int64(8), np.int64(10), np.int64(11), np.int64(12), np.int64(13), np.int64(17), np.int64(18), np.int64(19), np.int64(20)]
 
 # transposing array in numpy
-
 print(a.transpose())
 print(a.T)
 print(a.swapaxes(0,1))
@@ -310,7 +308,6 @@ print(np.split(a,2,axis=1)) # spliting across column
 
 
 # aggrate function in numpy
-
 a = np.array([
     [1,2,3,4],
     [5,6,7,8],
